@@ -1,0 +1,24 @@
+{
+  "$schema": "Tokens Studio / W3C-style design tokens (hand-authored; values from Evoq-crm-v1 globals.css and lib/ui.ts)",
+  "color": {
+    "brand": { "50": "#EFF6FF", "100": "#DBEAFE", "500": "#3B82F6", "600": "#2563EB", "700": "#1D4ED8", "900": "#0C2472" },
+    "light": { "background": "#EFF6FF", "surface": "#F9FBFF", "card": "#FFFFFF", "border": "#E3ECFC", "borderStrong": "#D5E0F6", "textPrimary": "#0F172A", "heading": "#0C2472", "textSecondary": "#475569", "textTertiary": "#64748B", "textFaint": "#94A3B8" },
+    "dark": { "background": "#000000", "surface": "#0F0F0F", "card": "#1C1C1E", "border": "#27272A", "borderStrong": "#3F3F46", "textPrimary": "#FAFAFA", "heading": "#F4F4F5", "textSecondary": "#D4D4D8", "textTertiary": "#A1A1AA", "textFaint": "#8A8A94" },
+    "semantic": { "success": "#238264", "successBg": "#E6F4EE", "warning": "#B45309", "warningBg": "#FEF3C7", "error": "#DC2626", "errorBg": "#FEE2E2", "info": "#2563EB", "infoBg": "#DBEAFE" },
+    "module": { "accounts": "#14B8A6", "contacts": "#3B82F6", "deals": "#8B5CF6", "leads": "#F59E0B", "tasks": "#EC4899" },
+    "kpi": [ { "fill": "#D6E4F9", "deep": "#2F6FED" }, { "fill": "#D0E5E0", "deep": "#238264" }, { "fill": "#FAE3D0", "deep": "#B45F1B" }, { "fill": "#F5D9E1", "deep": "#C74C78" } ]
+  },
+  "font": { "family": "Inter" },
+  "type": {
+    "display": { "size": 28, "line": 36, "weight": 600 }, "h1": { "size": 20, "line": 28, "weight": 600 }, "appBarTitle": { "size": 18, "line": 24, "weight": 700 },
+    "h2": { "size": 16, "line": 24, "weight": 600 }, "title": { "size": 15, "line": 20, "weight": 600 }, "body": { "size": 14, "line": 20, "weight": 400 },
+    "label": { "size": 14, "line": 20, "weight": 500 }, "fieldLabel": { "size": 13, "line": 18, "weight": 500 }, "button": { "size": 15, "line": 20, "weight": 700 }, "caption": { "size": 12, "line": 16, "weight": 400 },
+    "kpi": { "size": 26, "line": 32, "weight": 700, "note": "web is 32/36; reduced for 2-up mobile grid" }, "sectionLabel": { "size": 12, "line": 16, "weight": 700, "tracking": "0.08em", "transform": "uppercase" }
+  },
+  "space": { "1": 4, "2": 8, "3": 12, "4": 16, "5": 20, "6": 24, "8": 32, "10": 40, "screenMargin": 16, "cardPadding": 16, "sectionGap": 12 },
+  "radius": { "sm": 8, "md": 12, "lg": 16, "xl": 24, "pill": 999 },
+  "elevation": { "1": "0 1px 2px rgba(15,23,42,.06)", "2": "0 4px 16px rgba(15,23,42,.10)", "3": "0 12px 32px rgba(15,23,42,.18)" },
+  "size": { "touchTarget": 48, "iconButton": 44, "button": 48, "buttonSm": 36, "input": 48, "appBar": 56, "bottomNav": 64, "fab": 56, "icon": { "sm": 16, "md": 20, "lg": 24 }, "avatar": { "sm": 24, "md": 40, "lg": 64 } },
+  "breakpoint": { "compact": 360, "standard": 393, "large": 430, "note": "portrait phones only; no tablet layout designed" },
+  "motion": { "sheet": "250ms cubic-bezier(.2,.8,.2,1)", "dialog": "200ms", "fade": "200ms" }
+}
